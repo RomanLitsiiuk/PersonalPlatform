@@ -37,8 +37,10 @@ export default tseslint.config(
     rules: {
       ...reactHooks.configs.recommended.rules,
       semi: ['error', 'always'],
+      indent: ['error', 2, { MemberExpression: 1 }],
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
       '@typescript-eslint/no-empty-object-type': 'off',
+      'no-console': 'warn',
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },
@@ -63,6 +65,7 @@ export default tseslint.config(
     rules: {
       semi: ['error', 'always'],
       'no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
+      'no-console': 'warn',
     },
   }
 );

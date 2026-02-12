@@ -42,15 +42,13 @@ if (isE2E && typeof window !== 'undefined') {
 }
 
 createRoot(rootEl).render(
-  <StrictMode>
-    <ErrorBoundary>
-      <Provider store={store}>
-        <ThemeProvider>
-          <AppInitializer>
-            <RouterProvider router={router} />
-          </AppInitializer>
-        </ThemeProvider>
-      </Provider>
-    </ErrorBoundary>
-  </StrictMode>
+  <ErrorBoundary>
+    <Provider store={store}>
+      <ThemeProvider>
+        <AppInitializer>
+          <RouterProvider router={router} />
+        </AppInitializer>
+      </ThemeProvider>
+    </Provider>
+  </ErrorBoundary>
 );

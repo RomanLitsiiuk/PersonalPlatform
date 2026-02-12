@@ -25,10 +25,10 @@ export const Input = styled.input<{ $error?: boolean }>`
   &:focus {
     outline: none;
     border-color: ${({ theme, $error }) =>
-      $error ? theme.colors.error : theme.colors.primary};
+    $error ? theme.colors.error : theme.colors.primary};
     box-shadow: 0 0 0 3px
       ${({ $error }) =>
-        $error ? 'rgba(231, 76, 60, 0.2)' : 'rgba(108, 92, 231, 0.2)'};
+    $error ? 'rgba(231, 76, 60, 0.2)' : 'rgba(108, 92, 231, 0.2)'};
   }
 
   &::placeholder {
