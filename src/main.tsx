@@ -38,7 +38,7 @@ if (!isE2E) {
 
 // Expose store for Cypress E2E tests
 if (isE2E && typeof window !== 'undefined') {
-  ;(window as unknown as { __store__: typeof store }).__store__ = store;
+  (window as unknown as { __store__: typeof store }).__store__ = store;
 }
 
 createRoot(rootEl).render(
@@ -52,3 +52,17 @@ createRoot(rootEl).render(
     </Provider>
   </ErrorBoundary>
 );
+
+// createRoot(rootEl).render(
+//   <StrictMode>
+//     <ErrorBoundary>
+//       <Provider store={store}>
+//         <ThemeProvider>
+//           <AppInitializer>
+//             <RouterProvider router={router} />
+//           </AppInitializer>
+//         </ThemeProvider>
+//       </Provider>
+//     </ErrorBoundary>
+//   </StrictMode>
+// );
